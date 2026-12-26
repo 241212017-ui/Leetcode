@@ -79,6 +79,7 @@
 | [3483-unique-3-digit-even-numbers](https://github.com/241212017-ui/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/241212017-ui/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [0835-image-overlap](https://github.com/241212017-ui/Leetcode/tree/master/0835-image-overlap) |
+| [0239-sliding-window-maximum](https://github.com/241212017-ui/Leetcode/tree/master/0239-sliding-window-maximum) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -104,6 +105,7 @@
 | [3620-network-recovery-pathways](https://github.com/241212017-ui/Leetcode/tree/master/3620-network-recovery-pathways) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/241212017-ui/Leetcode/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/241212017-ui/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [0239-sliding-window-maximum](https://github.com/241212017-ui/Leetcode/tree/master/0239-sliding-window-maximum) |
 ## Matrix
 |  |
 | ------- |
@@ -404,6 +406,7 @@
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/241212017-ui/Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/241212017-ui/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/241212017-ui/Leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
+| [0239-sliding-window-maximum](https://github.com/241212017-ui/Leetcode/tree/master/0239-sliding-window-maximum) |
 ## Enumeration
 |  |
 | ------- |
@@ -455,11 +458,13 @@
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/241212017-ui/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/241212017-ui/Leetcode/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [0239-sliding-window-maximum](https://github.com/241212017-ui/Leetcode/tree/master/0239-sliding-window-maximum) |
 ## Monotonic Queue
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/241212017-ui/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/241212017-ui/Leetcode/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [0239-sliding-window-maximum](https://github.com/241212017-ui/Leetcode/tree/master/0239-sliding-window-maximum) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -557,4 +562,8 @@
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/241212017-ui/Leetcode/tree/master/0836-rectangle-overlap) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/241212017-ui/Leetcode/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
