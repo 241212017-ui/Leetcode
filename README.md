@@ -587,4 +587,8 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/241212017-ui/Leetcode/tree/master/1143-longest-common-subsequence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/241212017-ui/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
