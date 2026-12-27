@@ -1,30 +1,19 @@
 class Solution {
 public:
-    int lengthOfLIS(vector<int>& a) {
-
-        int n = a.size();
-
-        if (n == 0)
-            return 0;
-
-        vector<int> res(n, 1);
-
-        for (int i = 0; i < n; i++) {
-
-            for (int j = 0; j < i; j++) {
-
-                if (a[j] < a[i]) {
-                    res[i] = max(res[i], res[j] + 1);
-                }
-            }
-        }
-
-        int ans = 1;
-
-        for (int i = 0; i < n; i++) {
-            ans = max(ans, res[i]);
-        }
-
-        return ans;
+int rec(int curr, int prev ,  int n ,  vector<int>&nums ,  vector<vector<int>>&dp){
+if(curr ==  n )return  0 ;
+if(dp[curr][prev+1] != -1) {return dp[curr][prev+1];
+}
+int not_take = rec(curr+1 , prev , n, nums , dp);
+int take = INT_MIN;
+if(prev == -1 || nums[curr]> nums[prev]){
+    take  = 1 +rec(curr+1, curr , n , nums , dp);
+} 
+return dp[curr][prev+1] = max(not_take , take);
+}
+    int lengthOfLIS(vector<int>& nums) {
+        int n  = nums.size();
+        vector<vector<int>>dp(n+1 ,vector<int>(n+1 ,-1));
+        return  rec(0 , -1 , n ,  nums , dp);
     }
 };
