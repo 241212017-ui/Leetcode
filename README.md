@@ -80,6 +80,7 @@
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/241212017-ui/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [0835-image-overlap](https://github.com/241212017-ui/Leetcode/tree/master/0835-image-overlap) |
 | [0239-sliding-window-maximum](https://github.com/241212017-ui/Leetcode/tree/master/0239-sliding-window-maximum) |
+| [0416-partition-equal-subset-sum](https://github.com/241212017-ui/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -166,6 +167,7 @@
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/241212017-ui/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/241212017-ui/Leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/241212017-ui/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [0416-partition-equal-subset-sum](https://github.com/241212017-ui/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 ## Topological Sort
 |  |
 | ------- |
@@ -566,4 +568,12 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/241212017-ui/Leetcode/tree/master/0239-sliding-window-maximum) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/241212017-ui/Leetcode/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/241212017-ui/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
