@@ -182,6 +182,7 @@
 | [2685-count-the-number-of-complete-components](https://github.com/241212017-ui/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/241212017-ui/Leetcode/tree/master/3310-remove-methods-from-project) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/241212017-ui/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [0098-validate-binary-search-tree](https://github.com/241212017-ui/Leetcode/tree/master/0098-validate-binary-search-tree) |
 ## Union-Find
 |  |
 | ------- |
@@ -564,11 +565,13 @@
 | ------- |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/241212017-ui/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [0450-delete-node-in-a-bst](https://github.com/241212017-ui/Leetcode/tree/master/0450-delete-node-in-a-bst) |
+| [0098-validate-binary-search-tree](https://github.com/241212017-ui/Leetcode/tree/master/0098-validate-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/241212017-ui/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [0450-delete-node-in-a-bst](https://github.com/241212017-ui/Leetcode/tree/master/0450-delete-node-in-a-bst) |
+| [0098-validate-binary-search-tree](https://github.com/241212017-ui/Leetcode/tree/master/0098-validate-binary-search-tree) |
 ## Geometry
 |  |
 | ------- |
@@ -597,4 +600,5 @@
 |  |
 | ------- |
 | [0450-delete-node-in-a-bst](https://github.com/241212017-ui/Leetcode/tree/master/0450-delete-node-in-a-bst) |
+| [0098-validate-binary-search-tree](https://github.com/241212017-ui/Leetcode/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
