@@ -563,10 +563,12 @@
 |  |
 | ------- |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/241212017-ui/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [0450-delete-node-in-a-bst](https://github.com/241212017-ui/Leetcode/tree/master/0450-delete-node-in-a-bst) |
 ## Binary Tree
 |  |
 | ------- |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/241212017-ui/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [0450-delete-node-in-a-bst](https://github.com/241212017-ui/Leetcode/tree/master/0450-delete-node-in-a-bst) |
 ## Geometry
 |  |
 | ------- |
@@ -591,4 +593,8 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/241212017-ui/Leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0450-delete-node-in-a-bst](https://github.com/241212017-ui/Leetcode/tree/master/0450-delete-node-in-a-bst) |
 <!---LeetCode Topics End-->
