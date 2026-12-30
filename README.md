@@ -263,6 +263,7 @@
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/241212017-ui/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3894-traffic-signal-color](https://github.com/241212017-ui/Leetcode/tree/master/3894-traffic-signal-color) |
 | [2485-find-the-pivot-integer](https://github.com/241212017-ui/Leetcode/tree/master/2485-find-the-pivot-integer) |
+| [0009-palindrome-number](https://github.com/241212017-ui/Leetcode/tree/master/0009-palindrome-number) |
 ## String
 |  |
 | ------- |
