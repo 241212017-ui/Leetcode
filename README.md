@@ -262,6 +262,7 @@
 | [0836-rectangle-overlap](https://github.com/241212017-ui/Leetcode/tree/master/0836-rectangle-overlap) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/241212017-ui/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3894-traffic-signal-color](https://github.com/241212017-ui/Leetcode/tree/master/3894-traffic-signal-color) |
+| [2485-find-the-pivot-integer](https://github.com/241212017-ui/Leetcode/tree/master/2485-find-the-pivot-integer) |
 ## String
 |  |
 | ------- |
@@ -308,6 +309,7 @@
 | [3903-smallest-stable-index-i](https://github.com/241212017-ui/Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/241212017-ui/Leetcode/tree/master/3904-smallest-stable-index-ii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/241212017-ui/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2485-find-the-pivot-integer](https://github.com/241212017-ui/Leetcode/tree/master/2485-find-the-pivot-integer) |
 ## Hash Table
 |  |
 | ------- |
