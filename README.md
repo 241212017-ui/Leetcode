@@ -266,6 +266,7 @@
 | [0009-palindrome-number](https://github.com/241212017-ui/Leetcode/tree/master/0009-palindrome-number) |
 | [0263-ugly-number](https://github.com/241212017-ui/Leetcode/tree/master/0263-ugly-number) |
 | [0728-self-dividing-numbers](https://github.com/241212017-ui/Leetcode/tree/master/0728-self-dividing-numbers) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/241212017-ui/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 ## String
 |  |
 | ------- |
@@ -342,6 +343,7 @@
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/241212017-ui/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [0001-two-sum](https://github.com/241212017-ui/Leetcode/tree/master/0001-two-sum) |
 | [3483-unique-3-digit-even-numbers](https://github.com/241212017-ui/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/241212017-ui/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 ## Two Pointers
 |  |
 | ------- |
@@ -608,4 +610,8 @@
 | ------- |
 | [0450-delete-node-in-a-bst](https://github.com/241212017-ui/Leetcode/tree/master/0450-delete-node-in-a-bst) |
 | [0098-validate-binary-search-tree](https://github.com/241212017-ui/Leetcode/tree/master/0098-validate-binary-search-tree) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/241212017-ui/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
