@@ -265,6 +265,7 @@
 | [2485-find-the-pivot-integer](https://github.com/241212017-ui/Leetcode/tree/master/2485-find-the-pivot-integer) |
 | [0009-palindrome-number](https://github.com/241212017-ui/Leetcode/tree/master/0009-palindrome-number) |
 | [0263-ugly-number](https://github.com/241212017-ui/Leetcode/tree/master/0263-ugly-number) |
+| [0728-self-dividing-numbers](https://github.com/241212017-ui/Leetcode/tree/master/0728-self-dividing-numbers) |
 ## String
 |  |
 | ------- |
