@@ -82,6 +82,7 @@
 | [0239-sliding-window-maximum](https://github.com/241212017-ui/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0416-partition-equal-subset-sum](https://github.com/241212017-ui/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0198-house-robber](https://github.com/241212017-ui/Leetcode/tree/master/0198-house-robber) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/241212017-ui/Leetcode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -211,6 +212,7 @@
 | [3731-find-missing-elements](https://github.com/241212017-ui/Leetcode/tree/master/3731-find-missing-elements) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/241212017-ui/Leetcode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/241212017-ui/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/241212017-ui/Leetcode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 ## Greedy
 |  |
 | ------- |
